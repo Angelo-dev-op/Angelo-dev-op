@@ -1,84 +1,99 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://avatars.githubusercontent.com/u/280392409?v=4"  />
-</div>
+<p align="center">
+  <img src="banner-ryan-angelo.png" width="100%" alt="Ryan Angelo — Desenvolvimento Front-End. Banner em azul e ciano." />
+</p>
 
-###
+# Olá, eu sou o Ryan!
 
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/ryan-angelo-4aa4352ba/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/angel._.kkj/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://wa.link/lf87lu" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  />
-  </a>
-</div>
+**Desenvolvedor Front-End em início de carreira · Formação PROA/Transforme-se concluída**
 
-###
+Desenvolvo projetos com **HTML, CSS e JavaScript**, com interesse em interfaces bem organizadas, experiência do usuário e trabalho colaborativo. Busco minha primeira oportunidade profissional em desenvolvimento e sigo aprofundando minha base técnica através da prática.
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=Angelo-dev-op.Angelo-dev-op&"  />
-</div>
+No projeto acadêmico **PlanBee**, atuei como Tech Lead e desenvolvedor, com contribuições em UI/UX. Essa experiência reuniu criação de interfaces, decisões de organização do código, revisão de páginas e integração do trabalho da equipe com Git e GitHub.
 
-###
+<p>
+  <a href="https://www.linkedin.com/in/ryan-angelo-4aa4352ba/"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=flat-square" height="26" alt="Conheça meu perfil no LinkedIn" /></a>
+  <a href="https://planbee-transforme-se.github.io/PlanBee/"><img src="https://img.shields.io/badge/Conhe%C3%A7a_o_PlanBee-0E7490?style=flat-square" height="26" alt="Abra o PlanBee publicado" /></a>
+</p>
 
-<h1 data-importer="text" align="center"></h1>
+## Tecnologias e ferramentas
 
-###
+**Front-end aplicado nos projetos**
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-1F2937?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" height="26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1F2937?style=flat-square&amp;logo=css&amp;logoColor=58A6FF" height="26" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" height="26" alt="JavaScript" />
+</p>
 
-###
+**Versionamento, colaboração e prototipação**
 
-<p data-importer="text" align="left">👋 Olá, eu sou o Ryan!<br><br>Sou desenvolvedor Front-End em formação, apaixonado por tecnologia e focado em construir interfaces web modernas e responsivas. Atualmente, estou expandindo meus conhecimentos práticos através de projetos autorais e capacitações intensivas.<br><br>- 🔭 tualmente estou estudando React, JavaScript e ecossistema front-end.]<br><br>- 📚Focado nas formações do Instituto PROA e cursos da DIO (Digital Innovation One).<br><br>- ⚡ No meu tempo livre, gosto de explorar novas tecnologias de IA, jogar no PC e criar projetos práticos para o meu portfólio.<br><br>-🌱 Minha base técnica passa por HTML, CSS, JavaScript e React.</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&amp;logo=git&amp;logoColor=F05032" height="26" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&amp;logo=github&amp;logoColor=FFFFFF" height="26" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-1F2937?style=flat-square&amp;logo=figma&amp;logoColor=58A6FF" height="26" alt="Figma" />
+</p>
 
-###
+Também apliquei **Python** em um projeto de automação e integração entre plataformas. **React está nos meus estudos atuais**, junto ao aprofundamento em JavaScript.
 
-<div align="center">
-  <h3>🚀 O que estou construindo agora</h3>
-  <p>Desenvolvendo aplicações web responsivas e aprimorando minhas habilidades em Front-End.</p>
-  
-  <a href="https://github.com/Angelo-dev-op/Site-KAdesentupidora">
-    <img src="https://img.shields.io/badge/Projeto-KA_Desentupidora-blue?style=flat-square&logo=github" alt="Projeto KA Desentupidora" />
-  </a>
-</div>
+## Projetos em destaque
 
+### 🐝 PlanBee
 
-### 🌟 Projeto em Destaque
+**Organização de eventos, tarefas e orçamento em uma aplicação web.**
 
-<div align="center">
-  <a href="https://github.com/Angelo-dev-op/tiktok-live-minecraft">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Angelo-dev-op&repo=tiktok-live-minecraft&theme=tokyonight&show_owner=true" alt="TikTok Live Minecraft" />
-  </a>
-  <p><em>🤖 Integração em Python para gerar blocos no Minecraft em tempo real quando mandam presentes (como rosas) nas lives do TikTok!</em></p>
-</div>
+Projeto desenvolvido em equipe durante a formação do Instituto PROA/Transforme-se. A aplicação reúne dashboard, gerenciamento de eventos, planejamento de tarefas, controle de despesas e personalização da conta.
 
-###
+**Minha participação no projeto acadêmico:**
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+- Atuação como Tech Lead e desenvolvedor, com contribuições em UI/UX.
+- Desenvolvimento do Dashboard e da página de Eventos.
+- Criação de wireframes e padronização visual das interfaces.
+- Revisão e integração de páginas, além de apoio ao fluxo de branches e pull requests.
 
-###
+Trabalhar nessa integração me ajudou a entender como decisões sobre interface, dados e organização do código afetam o funcionamento de uma aplicação inteira.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-</div>
+**Tecnologias:** HTML, CSS, JavaScript e localStorage. A aplicação tem caráter demonstrativo, com dados armazenados no navegador e autenticação simulada.
 
-###
+**[Ver aplicação](https://planbee-transforme-se.github.io/PlanBee/)** · **[Ver código](https://github.com/PlanBee-Transforme-se/PlanBee)**
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
+### KA Desentupidora
 
-###
+**Site institucional para apresentação de serviços e canais de contato.**
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=Angelo-dev-op&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+Projeto com HTML e CSS que organiza as informações da empresa, apresenta os serviços e facilita o acesso aos contatos. É uma aplicação prática de estruturação de conteúdo, composição visual e desenvolvimento de páginas para a web.
 
-###
+**Tecnologias:** HTML e CSS.
+
+**[Ver site](https://site-k-adesentupidora.vercel.app)** · **[Ver código](https://github.com/Angelo-dev-op/Site-KAdesentupidora)**
+
+### TikTok Live + Minecraft
+
+**Automação em Python que conecta interações de uma live a ações no Minecraft.**
+
+O projeto integra eventos do TikTok com um servidor de Minecraft, incluindo obtenção e processamento de imagens de perfil e comunicação via RCON. Foi uma oportunidade de explorar programação assíncrona, integração entre ferramentas e investigação de problemas durante os testes.
+
+**Tecnologias:** Python, AsyncIO, TikTokLive, Pillow e MCRcon.
+
+**[Ver código e documentação](https://github.com/Angelo-dev-op/tiktok-live-minecraft)**
+
+## Formação e aprendizado
+
+- **PROA/Transforme-se:** formação em desenvolvimento front-end concluída, com aplicação dos conhecimentos no projeto em equipe PlanBee.
+- **Estudos atuais:** JavaScript e React, com foco em consolidar fundamentos e desenvolver novos projetos.
+- **Aprendizado complementar:** estudos e cursos na DIO.
+
+Tenho interesse em aproximar desenvolvimento e design. Além do código, minha experiência com criação visual, Canva e edição de vídeo contribui para o cuidado com a apresentação das interfaces e dos conteúdos.
+
+## Vamos conversar?
+
+Estou em busca da minha primeira oportunidade em desenvolvimento e aberto a conversar sobre projetos, colaboração e aprendizado.
+
+**[Fale comigo pelo LinkedIn](https://www.linkedin.com/in/ryan-angelo-4aa4352ba/)**
+
+[WhatsApp](https://wa.link/lf87lu) · [Instagram](https://www.instagram.com/angel._.kkj/)
+
+---
+
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Angelo-dev-op.Angelo-dev-op&amp;" alt="Contador de visitas ao perfil de Angelo-dev-op" />
+</p>
