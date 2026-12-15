@@ -64,7 +64,7 @@ Projeto com HTML e CSS que organiza as informações da empresa, apresenta os se
 
 **Tecnologias:** HTML e CSS.
 
-**[Ver site](https://site-k-adesentupidora.vercel.app)** · **[Ver código](https://github.com/Angelo-dev-op/Site-KAdesentupidora)**
+**[Ver site](https://kadesentupidora.com.br/)** · **[Ver código](https://github.com/Angelo-dev-op/Site-KAdesentupidora)**
 
 ### TikTok Live + Minecraft
 
